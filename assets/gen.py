@@ -62,7 +62,7 @@ who = (T(48, 32, "PhD candidate, North Carolina A&T State University, Greensboro
        + T(48, 84, "and I care whether a model survives honest validation: blocked, nested, weighted, uncertain.", 15, "bone", "rise a2")
        + f'<line class="rise a3" x1="48" y1="112" x2="952" y2="112" stroke="var(--rule)" stroke-width="1" opacity=".6"/>'
        + T(48, 146, "FOCUS  ▸", 11, "muted", "rise a4", ls=2.5) + T(164, 146, "Exposure science · Mixture epidemiology · Spatial ML · Agentic AI · LLMs · RAG", 15, "bone", "rise a4")
-       + T(48, 180, "DATA  ▸", 11, "muted", "rise a5", ls=2.5) + T(164, 180, "Soil metals · Serum PFAS · Urinary biomonitoring · CDC PLACES · Census & TIGER", 15, "bone", "rise a5")
+       + T(48, 180, "DATA  ▸", 11, "muted", "rise a5", ls=2.5) + T(164, 180, "Soil metals · Serum PFAS · Urinary biomonitoring · CDC 500 Cities · Census & TIGER", 15, "bone", "rise a5")
        + T(48, 214, "STATUS  ▸", 11, "muted", "rise a6", ls=2.5) + T(164, 214, "Prelims submitted · three papers published, November 2026 · open to collaboration", 15, "accent", "rise a6"))
 svg("whoami", 236, who, "About Anurodh")
 
@@ -79,10 +79,10 @@ def rows(name, items, label):
 
 research = [
     ("01 / SOIL METALS → SMALL-AREA STROKE PREVALENCE", "Can household soil metals, soil properties, housing, roads and demographics predict modeled stroke prevalence by census tract?",
-     "Tree ensembles and Ridge under nested leave-one-tract-out and spatially blocked validation; SHAP; honest about 36 tracts.",
+     "Extra Trees, Random Forest, XGBoost and Ridge under nested leave-one-tract-out validation; honest about 36 tracts.",
      "IJERPH 2026, 23(12), 1442 · doi:10.3390/ijerph23121442  —  PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING"),
     ("02 / PFAS MIXTURES × BUTYRYLCHOLINESTERASE", "Serum PFAS and circulating BChE in U.S. adults, using the NHANES 2021–2023 cycle that measured the enzyme for the first time.",
-     "Survey-weighted quantile g-computation and single-PFAS models; WQS and BKMR sensitivity analyses.",
+     "Survey-weighted quantile g-computation and single-PFAS models; WQS and BKMR as exploratory checks.",
      "TOXICS 2026, 14(12), 1031 · doi:10.3390/toxics14121031  —  R · SURVEY · QGCOMP · GWQS · BKMR"),
     ("03 / ELEMENT-SPECIFIC PREDICTABILITY OF RESIDENTIAL SOIL METALS", "Multi-output machine learning for Pb, Cd, Zn, Se and Cu from covariates alone, tested with spatial blocking and an external city.",
      "Shows which elements carry covariate signal and which do not, and why random CV overstates all of them.",
