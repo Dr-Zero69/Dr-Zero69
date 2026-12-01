@@ -91,7 +91,18 @@ research = [
      "Phase 0 complete: analyte and cycle selection, detection audit, joint cohort. Phase 1: weighted percentiles.",
      "NHANES 2011–2018 · PYTHON · DESIGN-BASED ESTIMATION · LLM EVALUATION  —  IN PROGRESS"),
 ]
-rows("research", research, "Research: four studies")
+def row_svgs(prefix, items, label):
+    """One SVG per item so each can be wrapped in its own link in the README."""
+    for i, (title, l1, l2, meta) in enumerate(items):
+        body = ('<g class="rise a1">' + T(48, 28, title, 17, "bone", weight=700, ls=0.8)
+                + T(48, 53, l1, 12, "bone") + T(48, 72, l2, 12, "muted") + T(48, 91, meta, 11, "accent", ls=0.4)
+                + '<line x1="48" y1="108" x2="952" y2="108" stroke="var(--rule)" stroke-width="1"/></g>')
+        svg(f"{prefix}{i+1}", 112, body, f"{label} {i+1}: {title}")
+
+
+research_links = ["https://doi.org/10.3390/ijerph23121442", "https://doi.org/10.3390/toxics14121031",
+                  "https://doi.org/10.3390/environments13120650", None]
+row_svgs("research", research, "Research")
 projects = [
     ("05 / VALORANT WIN-RATE PREDICTION", "Player performance statistics (K/D, kills, deaths, assists, maps, agents) as predictors of win rate.",
      "Feature engineering and model comparison in a notebook, because epidemiologists also play games.", "JUPYTER · PYTHON · SCIKIT-LEARN  —  github.com/Dr-Zero69/Valorant-Win-Rate-Prediction"),
@@ -147,6 +158,9 @@ def pic(name, alt, width=None):
 
 
 U = "Dr-Zero69"
+research_md = chr(10).join(
+    (f'<a href="{href}">{pic(f"research{i+1}", t.split(" / ", 1)[1].title())}</a>' if href else pic(f"research{i+1}", t.split(" / ", 1)[1].title()))
+    for i, ((t, _, _, _), href) in enumerate(zip(research, research_links)))
 readme = f"""<div align="center">
 
 {pic("header", "Anurodh Jha")}
@@ -154,6 +168,7 @@ readme = f"""<div align="center">
 <a href="https://github.com/{U}?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/REPOSITORIES-0d1117?style=flat-square&logo=github&logoColor=ffffff"/><img src="https://img.shields.io/badge/REPOSITORIES-ffffff?style=flat-square&logo=github&logoColor=000000" alt="Repositories"/></picture></a>
 <a href="https://www.ncat.edu/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NC%20A%26T-0d1117?style=flat-square&logo=academia&logoColor=ffffff"/><img src="https://img.shields.io/badge/NC%20A%26T-ffffff?style=flat-square&logo=academia&logoColor=000000" alt="North Carolina A&T State University"/></picture></a>
 <a href="https://www.linkedin.com/in/anurodh-jha-690105145/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
+<a href="https://www.researchgate.net/profile/Anurodh-Jha-2"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RESEARCHGATE-0d1117?style=flat-square&logo=researchgate&logoColor=ffffff"/><img src="https://img.shields.io/badge/RESEARCHGATE-ffffff?style=flat-square&logo=researchgate&logoColor=000000" alt="ResearchGate"/></picture></a>
 <a href="https://www.cdc.gov/nchs/nhanes/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NHANES-0d1117?style=flat-square&logo=databricks&logoColor=ffffff"/><img src="https://img.shields.io/badge/NHANES-ffffff?style=flat-square&logo=databricks&logoColor=000000" alt="NHANES"/></picture></a>
 <a href="https://www.cdc.gov/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/CDC-0d1117?style=flat-square&logo=cdc&logoColor=ffffff"/><img src="https://img.shields.io/badge/CDC-ffffff?style=flat-square&logo=cdc&logoColor=000000" alt="CDC"/></picture></a>
 
@@ -162,7 +177,7 @@ readme = f"""<div align="center">
 {pic("s01", "01 — who am i")}
 {pic("whoami", "About Anurodh")}
 {pic("s02", "02 — research")}
-{pic("research", "Four studies")}
+{research_md}
 {pic("s03", "03 — side projects")}
 {pic("projects", "Side projects")}
 {pic("s04", "04 — telemetry")}
