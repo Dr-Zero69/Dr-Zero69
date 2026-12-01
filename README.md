@@ -18,14 +18,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="Side projects"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — telemetry"/></picture>
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Dr-Zero69&show_icons=true&hide_border=true&bg_color=00000000&title_color=6FCFB5&icon_color=6FCFB5&text_color=E6E6E6"/><img src="https://github-readme-stats.vercel.app/api?username=Dr-Zero69&show_icons=true&hide_border=true&bg_color=00000000&title_color=1F6F5F&icon_color=1F6F5F&text_color=2B2B2B&hide_title=false" width="48%" alt="GitHub statistics"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Dr-Zero69&layout=compact&hide_border=true&bg_color=00000000&title_color=6FCFB5&text_color=E6E6E6"/><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dr-Zero69&layout=compact&hide_border=true&bg_color=00000000&title_color=1F6F5F&text_color=2B2B2B" width="48%" alt="Repository languages"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Dr-Zero69&bg_color=00000000&color=E6E6E6&line=6FCFB5&point=6FCFB5&area=true&area_color=6FCFB5&hide_border=true"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=Dr-Zero69&bg_color=ffffff00&color=2B2B2B&line=1F6F5F&point=1F6F5F&area=true&area_color=1F6F5F&hide_border=true" width="97%" alt="Contribution activity"/></picture>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"/><img src="assets/telemetry.svg" alt="GitHub telemetry: statistics, languages, contribution activity"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — the route"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"/><img src="assets/timeline.svg" alt="Route: 2022 to 2027"/></picture>

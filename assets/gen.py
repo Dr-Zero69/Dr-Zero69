@@ -147,12 +147,6 @@ def pic(name, alt, width=None):
 
 
 U = "Dr-Zero69"
-stats_l = f"https://github-readme-stats.vercel.app/api?username={U}&show_icons=true&hide_border=true&bg_color=00000000&title_color=1F6F5F&icon_color=1F6F5F&text_color=2B2B2B&hide_title=false"
-stats_d = f"https://github-readme-stats.vercel.app/api?username={U}&show_icons=true&hide_border=true&bg_color=00000000&title_color=6FCFB5&icon_color=6FCFB5&text_color=E6E6E6"
-langs_l = f"https://github-readme-stats.vercel.app/api/top-langs/?username={U}&layout=compact&hide_border=true&bg_color=00000000&title_color=1F6F5F&text_color=2B2B2B"
-langs_d = f"https://github-readme-stats.vercel.app/api/top-langs/?username={U}&layout=compact&hide_border=true&bg_color=00000000&title_color=6FCFB5&text_color=E6E6E6"
-graph_l = f"https://github-readme-activity-graph.vercel.app/graph?username={U}&bg_color=ffffff00&color=2B2B2B&line=1F6F5F&point=1F6F5F&area=true&area_color=1F6F5F&hide_border=true"
-graph_d = f"https://github-readme-activity-graph.vercel.app/graph?username={U}&bg_color=00000000&color=E6E6E6&line=6FCFB5&point=6FCFB5&area=true&area_color=6FCFB5&hide_border=true"
 readme = f"""<div align="center">
 
 {pic("header", "Anurodh Jha")}
@@ -173,14 +167,7 @@ readme = f"""<div align="center">
 {pic("projects", "Side projects")}
 {pic("s04", "04 — telemetry")}
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="{stats_d}"/><img src="{stats_l}" width="48%" alt="GitHub statistics"/></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="{langs_d}"/><img src="{langs_l}" width="48%" alt="Repository languages"/></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="{graph_d}"/><img src="{graph_l}" width="97%" alt="Contribution activity"/></picture>
-
-</div>
+{pic("telemetry", "GitHub telemetry: statistics, languages, contribution activity")}
 
 {pic("s05", "05 — the route")}
 {pic("timeline", "Route: 2022 to 2027")}
