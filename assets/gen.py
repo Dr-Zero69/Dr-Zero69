@@ -63,7 +63,7 @@ who = (T(48, 32, "PhD candidate, North Carolina A&T State University, Greensboro
        + f'<line class="rise a3" x1="48" y1="112" x2="952" y2="112" stroke="var(--rule)" stroke-width="1" opacity=".6"/>'
        + T(48, 146, "FOCUS  ▸", 11, "muted", "rise a4", ls=2.5) + T(164, 146, "Exposure science · Mixture epidemiology · Spatial ML · Agentic AI · LLMs · RAG", 15, "bone", "rise a4")
        + T(48, 180, "DATA  ▸", 11, "muted", "rise a5", ls=2.5) + T(164, 180, "Soil metals · Serum PFAS · Urinary biomonitoring · CDC PLACES · Census & TIGER", 15, "bone", "rise a5")
-       + T(48, 214, "STATUS  ▸", 11, "muted", "rise a6", ls=2.5) + T(164, 214, "Prelims submitted · one paper accepted, two under review · open to collaboration", 15, "accent", "rise a6"))
+       + T(48, 214, "STATUS  ▸", 11, "muted", "rise a6", ls=2.5) + T(164, 214, "Prelims submitted · three papers published, November 2026 · open to collaboration", 15, "accent", "rise a6"))
 svg("whoami", 236, who, "About Anurodh")
 
 # ---------------- rows (research / projects)
@@ -80,13 +80,13 @@ def rows(name, items, label):
 research = [
     ("01 / SOIL METALS → SMALL-AREA STROKE PREVALENCE", "Can household soil metals, soil properties, housing, roads and demographics predict modeled stroke prevalence by census tract?",
      "Tree ensembles and Ridge under nested leave-one-tract-out and spatially blocked validation; SHAP; honest about 36 tracts.",
-     "PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING · MORAN'S I  —  IJERPH, REVISED AFTER REVIEW"),
+     "IJERPH 2026, 23(12), 1442 · doi:10.3390/ijerph23121442  —  PYTHON · SCIKIT-LEARN · SHAP · ARCGIS PRO · KRIGING"),
     ("02 / PFAS MIXTURES × BUTYRYLCHOLINESTERASE", "Serum PFAS and circulating BChE in U.S. adults, using the NHANES 2021–2023 cycle that measured the enzyme for the first time.",
      "Survey-weighted quantile g-computation and single-PFAS models; WQS and BKMR sensitivity analyses.",
-     "R · SURVEY · QGCOMP · GWQS · BKMR  —  TOXICS, ACCEPTED NOVEMBER 2026"),
+     "TOXICS 2026, 14(12), 1031 · doi:10.3390/toxics14121031  —  R · SURVEY · QGCOMP · GWQS · BKMR"),
     ("03 / ELEMENT-SPECIFIC PREDICTABILITY OF RESIDENTIAL SOIL METALS", "Multi-output machine learning for Pb, Cd, Zn, Se and Cu from covariates alone, tested with spatial blocking and an external city.",
      "Shows which elements carry covariate signal and which do not, and why random CV overstates all of them.",
-     "PYTHON · RANDOM FOREST · SPATIAL CV · GEOPANDAS  —  ENVIRONMENTS, REVISED AFTER REVIEW"),
+     "ENVIRONMENTS 2026, 13(12), 650 · doi:10.3390/environments13120650  —  PYTHON · RANDOM FOREST · SPATIAL CV"),
     ("04 / LANGUAGE MODELS × URINARY BIOMONITORING", "An NHANES-based reference set so that LLMs interpreting urinary biomonitoring results can be scored against truth.",
      "Phase 0 complete: analyte and cycle selection, detection audit, joint cohort. Phase 1: weighted percentiles.",
      "NHANES 2011–2018 · PYTHON · DESIGN-BASED ESTIMATION · LLM EVALUATION  —  IN PROGRESS"),
@@ -118,7 +118,7 @@ svg("stack", 32 * len(stack) + 20, sb, "Technical stack")
 # ---------------- timeline
 tl = [("2022", "Joined GitHub. First notebooks.", False), ("2024", "Firebrand trajectory predictor · Azure AI Vision labs · first spatial models.", False),
       ("2025", "Battery heater-signal modelling · Valorant win-rate prediction · soil metal analyses begin.", False),
-      ("2026", "Three manuscripts submitted and revised · Toxics paper accepted · prelims · LLM Phase 0.", True),
+      ("2026", "Three papers published: Toxics, IJERPH, Environments · prelims · LLM Phase 0.", True),
       ("2027", "Phase 1 reference percentiles · full dissertation draft · defense · graduation (May).", False)]
 tb = f'<line class="draw" x1="110" y1="10" x2="110" y2="{40*len(tl)+10}" stroke="var(--rule)" stroke-width="1"/>'
 for i, (yr, s, now) in enumerate(tl):
